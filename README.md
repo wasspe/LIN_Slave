@@ -59,3 +59,6 @@ STM32_Programmer_CLI -c port=SWD -w build/Debug/LIN_Slave.elf -rst
  
 Mohamed Wassim Ben Ayed, ENISo Sousse
  
+## Credits and license
+
+The LIN code is based on the ControllersTech LIN tutorial. My code is under the [MIT License](LICENSE). ST HAL and CMSIS files keep their own licenses.
