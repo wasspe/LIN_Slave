@@ -48,8 +48,8 @@ UART_HandleTypeDef huart3;
 /* USER CODE BEGIN PV */
 #define SERVO_MIN   220      // ~0 deg
 #define SERVO_MAX   860      // ~180 deg
-#define SLOW_STEP   6        // ticks per 20 ms  (~7 s per sweep)
-#define FAST_STEP   24       // ticks per 20 ms  (~1.1 s per sweep)
+#define SLOW_STEP   6        // ticks per 20 ms  
+#define FAST_STEP   24       // ticks per 20 ms  
 uint16_t lastStep = SLOW_STEP;   // remembers the speed of the last sweep
 
 
